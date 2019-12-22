@@ -6,13 +6,13 @@ You must have noticed a small insect flying around in a large room. This is proo
 
 The solution begins with a circle large enough that the user can notice, which shrinks towards the center of the calibration stimulus. As the circle shrinks when the user looks at it, a pair of insect-like pixel blocks appear. 1 insect is the current detected gaze location, and the other is a mirror reflection of it and they both get re-centered every 200 ms. From the user's standpoint these insects move at random since eye-gaze paths are relatively random and move fast enough that there's no chance for the eyes to actually "stare" at them forcefully. Hence, the process to the user appears effortless and is creates a mental workload similar to the way you read words in a book and the animation does all the effort of guiding the eyes where they need to gaze.
 
-<calsupportimg1>
+**TODO: calsupportimg1**
 
 Eye gaze path illustration demonstrating how eyes must pass through the center of the calibraiton point leading to symmetry along the center.
 
-<calsupportimg2>
+**TODO: calsupportimg2**
 
 Collected gaze pionts when averaged leads to very accurate calibration.
 
-<calsupportimg3>
+**TODO: calsupportimg3**
 
