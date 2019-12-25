@@ -1,3 +1,5 @@
+The downloaded package does not need any installation and is ready to use based on the instructions provided below. If you want the software to be used by multiple users, you should make another copy of the unzipped folder. All user preferences are saved to the folder the program is launched from.
+
 ### System Requirements
 * Tested to work with Windows 8 and Windows 10.  Have not tested on Windows 7, but should work according to Microsoft documentation.
 * Tested with Tobii 4C eye tracking hardware, but according to Tobii documentation, the software should work with any Tobii tracker.  Tobii 4C requires it's own software: [https://tobiigaming.com/getstarted/](https://tobiigaming.com/getstarted/)
