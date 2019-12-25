@@ -11,4 +11,4 @@ Noteworthy enhancements tested to be more intuitive and productive compared to o
 * Hidden cursor and thus the screen doesn't hover/light-up everywhere you look
 
 # Getting Started
-
+The software can be downloaded from Releases here on Github: TODO.
