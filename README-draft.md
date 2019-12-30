@@ -14,3 +14,6 @@ Noteworthy enhancements tested to be more intuitive and productive compared to o
 The software can be downloaded from Releases here on Github: TODO.
 
 Getting started wiki page: TODO link here.
+
+# License
+Project is licensed under the Apache License version 2.0.
