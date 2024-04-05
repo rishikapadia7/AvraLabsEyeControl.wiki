@@ -1,3 +1,7 @@
+### Download
+
+[https://github.com/rishikapadia7/AvraLabsEyeControl/tree/master/ReleaseZips](https://github.com/rishikapadia7/AvraLabsEyeControl/tree/master/ReleaseZips)
+
 The downloaded package does not need any installation and is ready to use based on the instructions provided below. If you want the software to be used by multiple users, you should make another copy of the unzipped folder. All user preferences are saved to the folder the program is launched from.
 
 ### System Requirements
